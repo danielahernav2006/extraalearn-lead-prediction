@@ -1,0 +1,79 @@
+{
+  "model_name": "Random Forest (tuned)",
+  "threshold": 0.22,
+  "high_priority_threshold": 0.7,
+  "features": [
+    "age",
+    "current_occupation",
+    "first_interaction",
+    "profile_completed",
+    "website_visits",
+    "time_spent_on_website",
+    "page_views_per_visit",
+    "last_activity",
+    "print_media_type1",
+    "print_media_type2",
+    "digital_media",
+    "educational_channels",
+    "referral"
+  ],
+  "categories": {
+    "current_occupation": [
+      "Professional",
+      "Student",
+      "Unemployed"
+    ],
+    "first_interaction": [
+      "Mobile App",
+      "Website"
+    ],
+    "profile_completed": [
+      "High",
+      "Low",
+      "Medium"
+    ],
+    "last_activity": [
+      "Email Activity",
+      "Phone Activity",
+      "Website Activity"
+    ],
+    "print_media_type1": [
+      "No",
+      "Yes"
+    ],
+    "print_media_type2": [
+      "No",
+      "Yes"
+    ],
+    "digital_media": [
+      "No",
+      "Yes"
+    ],
+    "educational_channels": [
+      "No",
+      "Yes"
+    ],
+    "referral": [
+      "No",
+      "Yes"
+    ]
+  },
+  "numeric_training_ranges": {
+    "age": [
+      18.0,
+      63.0
+    ],
+    "website_visits": [
+      0.0,
+      30.0
+    ],
+    "time_spent_on_website": [
+      0.0,
+      2537.0
+    ],
+    "page_views_per_visit": [
+      0.0,
+      18.434
+    ]
+  }
+}
